@@ -1,20 +1,20 @@
 {
-  "name": "unicad_kit",
-  "package": "unicad-kit",
-  "version": "1.0.0",
-  "title": "مكتبة unicad_kit — مكتبة KitCli للغة APL للغة APL",
-  "description": "مكتبة KitCli للغة APL. كلمات عربية للغة APL تلف حزمة KitCli.",
-  "entry": "unicad_kit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "unicad-kit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "unicad_kit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-unicad_kit"
+ "name": "unicad_kit",
+ "package": "unicad-kit",
+ "version": "1.0.0",
+ "title": "مكتبة unicad_kit للغة APL",
+ "description": "مكتبة KitCli للغة APL. كلمات عربية للغة APL تلف حزمة KitCli.",
+ "entry": "unicad_kit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "unicad-kit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "unicad_kit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-unicad_kit"
 }
