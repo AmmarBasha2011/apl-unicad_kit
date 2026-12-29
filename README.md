@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة unicad_kit للغة APL
 
 مكتبة KitCli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `KitCli`.
